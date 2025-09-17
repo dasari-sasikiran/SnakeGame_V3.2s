@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Game console</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="wrap">
+    <header class="top">
+      <!-- Leave this empty for your title -->
+      <h1 class="game-title">SnakeGame WebControle</h1>
+    </header>
+
+
+    <main class="console" role="application" aria-label="Gaming console">
+      <!-- D-Pad -->
+      <section class="dpad" aria-label="Directional pad">
+        <div class="row">
+          <button id="btn-left" class="btn dpad-btn left" aria-label="Left">◀</button>
+          
+          <button id="btn-right" class="btn dpad-btn right" aria-label="Right">▶</button>
+        </div>
+      </section>
+
+
+      <!-- Controls -->
+      <section class="controls" aria-label="Controls">
+        <button id="btn-pause" class="btn control-btn" aria-pressed="false" aria-label="Pause Play">⏯</button>
+        <button id="btn-restart" class="btn control-btn" aria-label="Restart">🔄</button>
+        <button id="btn-mute" class="btn control-btn" aria-pressed="false" aria-label="Mute">🔇</button>
+      </section>
+
+      <section class="dpad" aria-label="Directional pad">
+        <button id="btn-up" class="btn dpad-btn up" aria-label="Up">▲</button>
+
+        <button id="btn-down" class="btn dpad-btn down" aria-label="Down">▼</button>
+      </section>
+    </main>
+
+
+    <footer class="status">
+      <div id="ws-status">WebSocket: <span id="ws-indicator">Disconnected</span></div>
+      <div id="last-action">Last: <span id="last-text">—</span></div>
+    </footer>
+  </div>
+
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
